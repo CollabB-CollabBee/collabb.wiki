@@ -56,11 +56,11 @@ The registry exists to ensure that certificates remain trustworthy for all parti
 ## Start Here
 
 * If you are looking for a specific certificate, begin with:
-* ➡ [Verify a Certificate](https://github.com/CollabB-CollabBee/collabb/wiki/Verify-a-Certificate)
+* ➡ [Verify a Certificate](https://github.com/CollabB-CollabBee/collabb/wiki/01-Verify-a-Certificate)
 * If you wish to understand how certification works, visit:
-* ➡ [Issuance Process](https://github.com/CollabB-CollabBee/collabb/wiki/Issuance-Process)
+* ➡ [Issuance Process](https://github.com/CollabB-CollabBee/collabb/wiki/04-Issuance-Process)
 * If you are contributing to a project and wish to qualify for certification, please review:
-* ➡ [Student Portfolio Guideline](https://github.com/CollabB-CollabBee/collabb/wiki/Student-Portfolio-Guidelines)
+* ➡ [Student Portfolio Guideline](https://github.com/CollabB-CollabBee/collabb/wiki/05-Student-Portfolio-Guidelines)
 
 Our Commitment
 
