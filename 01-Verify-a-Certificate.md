@@ -190,8 +190,8 @@ If you believe a certificate has been forged, altered, or misused, please open a
 ## Related Pages
 
 - [[Home](https://github.com/CollabB-CollabBee/collabb/wiki)
-- [Certificate Registry](https://github.com/CollabB-CollabBee/collabb/02-Certificate-Registry)
-- [[Issuance Process]]
-- [[Certificate Standards]]
-- [[Revocations]]
-- [[FAQ]]
+- [Certificate Registry](https://github.com/CollabB-CollabBee/collabb/wiki/02-Certificate-Registry)
+- [Issuance Process](https://github.com/CollabB-CollabBee/collabb/wiki/04-Issuance-Process)
+- [Certificate Standards](https://github.com/CollabB-CollabBee/collabb/wiki/06-Certificate-Standards)
+- [Revocations](https://github.com/CollabB-CollabBee/collabb/wiki/07-Revocations)
+- [FAQ](https://github.com/CollabB-CollabBee/collabb/wiki/08-FAQ)
