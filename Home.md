@@ -55,12 +55,12 @@ The registry exists to ensure that certificates remain trustworthy for all parti
 
 ## Start Here
 
-If you are looking for a specific certificate, begin with:
-➡ Verify a Certificate
-If you wish to understand how certification works, visit:
-➡ Issuance Process
-If you are contributing to a project and wish to qualify for certification, please review:
-➡ Student Portfolio Guidelines and Certificate Standards
+* If you are looking for a specific certificate, begin with:
+* ➡ [Verify a Certificate](https://github.com/CollabB-CollabBee/collabb/wiki/Verify-a-Certificate)
+* If you wish to understand how certification works, visit:
+* ➡ [Issuance Process](https://github.com/CollabB-CollabBee/collabb/wiki/Issuance-Process)
+* If you are contributing to a project and wish to qualify for certification, please review:
+* ➡ [Student Portfolio Guideline](https://github.com/CollabB-CollabBee/collabb/wiki/Student-Portfolio-Guidelines)
 
 Our Commitment
 
